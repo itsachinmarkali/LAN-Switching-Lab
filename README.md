@@ -32,3 +32,8 @@ Two departments (HR & IT) are separated using VLANs but can communicate using a 
 
 ## 🚀 Author
 Sachin Markali
+
+## 🔐 Security Note
+This project is created for educational purposes only.  
+No real network credentials, passwords, or sensitive data are included.  
+All IP addresses used are private and for simulation only.
