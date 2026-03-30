@@ -1,0 +1,8 @@
+# Ignore temporary/system files
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# Packet Tracer temp files
+*.pkt~
